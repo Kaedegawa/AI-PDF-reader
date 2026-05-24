@@ -1,0 +1,7 @@
+Upload PDF
+Extract Text
+Clean Text
+Chunk Text
+Create Embeddings / Store in Vector Database
+Retrieve Relevant Chunks
+Generate Chunks
